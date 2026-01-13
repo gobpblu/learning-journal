@@ -1,0 +1,84 @@
+body {
+    margin: 0;
+    font-family: "Source Sans 3", sans-serif;
+    display: grid;
+    grid-template-rows: 60px 1fr 105px;
+    grid-template-areas:
+"header"
+"main"
+"footer";
+    height: 100vh;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1rem;
+    grid-area: header;
+}
+
+header h1 {
+    font-family: "Roboto", sans-serif;
+    font-size: 1rem;
+    color: #0E0E0E;
+}
+
+#journal-link {
+    text-transform: none;
+}
+
+header a {
+    color: #090909;
+    font-size: 1rem;
+    margin-left: 1rem;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+
+header a:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.header-left-container {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.header-left-container a {
+
+}
+
+.header-logo {
+    width: 24px;
+    height: 24px;
+}
+
+main {
+    grid-area: main;
+}
+
+footer {
+    background-color: #202020;
+    grid-area: footer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+footer p {
+    margin: 0;
+    font-size: 0.75rem;
+}
+
+.footer-title {
+    font-weight: bold;
+    color: #ECECEC;
+}
+
+.footer-subtitle {
+    color: #D7D7D7;
+}

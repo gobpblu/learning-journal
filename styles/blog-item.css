@@ -1,0 +1,70 @@
+.blog-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    margin: 2.125rem 1.25rem 0.5rem;
+}
+
+.blog-img {
+    border-radius: 3px;
+}
+
+.blog-title {
+    margin: 0;
+}
+
+.blog-time {
+    font-size: 0.875rem;
+    color: black;
+}
+
+.blog-desc {
+    color: #505050;
+    line-height: 1.25;
+    margin-top: 0;
+}
+
+section .blog-item {
+    margin: 0;
+}
+
+#blog1 {
+    grid-area: blog1;
+}
+
+#blog2 {
+    grid-area: blog2;
+}
+
+#blog3 {
+    grid-area: blog3;
+}
+
+#blog4 {
+    grid-area: blog4;
+    display: none;
+}
+
+#blog5 {
+    grid-area: blog5;
+    display: none;
+}
+
+#blog6 {
+    grid-area: blog6;
+    display: none;
+}
+
+@media (min-width: 768px) {
+    #blog4 {
+        display: flex;
+    }
+
+    #blog5 {
+        display: flex;
+    }
+
+    #blog6 {
+        display: flex;
+    }
+}

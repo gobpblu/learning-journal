@@ -1,0 +1,89 @@
+main {
+    margin: 1.5rem;
+}
+
+.main-time {
+    color: #151515;
+    font-size: 0.75rem;
+}
+
+h1 {
+    font-size: 2rem;
+    line-height: 1.082;
+    margin: 0.5rem 0;
+}
+
+p {
+    font-size: 1rem;
+    line-height: 1.2;
+    color: #151515;
+}
+
+.about-myself-p {
+    margin-bottom: 3rem;
+}
+
+.avatar-img {
+    width: 182px;
+    height: 182px;
+    border-radius: 100%;
+    margin: 0.5em 0;
+}
+
+h4 {
+    text-align: center;
+    margin-top: 3em;
+}
+
+.blog-item {
+    margin: 0;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 18px;
+    }
+
+    #recent-posts h4 {
+        grid-area: blog;
+    }
+
+    #recent-posts {
+        display: grid;
+        gap: 0 1rem;
+        grid-template-columns: minmax(70px, 1fr) minmax(70px, 1fr) minmax(70px, 1fr);
+        grid-template-areas:
+    ". blog ."
+    "blog1 blog2 blog3";
+    }
+
+    #about-myself {
+        display: grid;
+        grid-template-rows: 30px 1fr 1fr 30px;
+        grid-column-gap: 1rem;
+        grid-row-gap: 0.5rem;
+        grid-template-areas:
+        "avatar ."
+    "avatar title"
+    "avatar desc"
+    "avatar .";
+    }
+
+    .avatar-img {
+        grid-area: avatar;
+    }
+
+    #about-myself-title {
+        margin: 0;
+        grid-area: title;
+    }
+
+    .about-myself-p {
+        margin: 0;
+        grid-area: desc;
+    }
+
+    .skills {
+        margin: 0 5rem;
+    }
+}
